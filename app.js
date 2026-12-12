@@ -6,7 +6,8 @@
   'use strict';
 
   var STORAGE_KEY = 'ds_lang';
-  var DEFAULT_LANG = 'ru';
+  var isEnPath = window.location.pathname.indexOf('/en') !== -1;
+  var DEFAULT_LANG = isEnPath ? 'en' : 'ru';
 
   var TRANSLATIONS = {
     ru: {
@@ -324,7 +325,7 @@
     } catch (e) {
       saved = null;
     }
-    var initial = saved === 'en' || saved === 'ru' ? saved : DEFAULT_LANG;
+    var initial = isEnPath ? 'en' : saved === 'en' || saved === 'ru' ? saved : DEFAULT_LANG;
     applyLanguage(initial, false);
 
     for (var i = 0; i < langButtons.length; i++) {
