@@ -1,0 +1,42 @@
+# Anton Sokolov — sokolxv
+
+> Антон Соколов (Anton Sokolov, ник/nickname: sokolxv, @sokolxv) — независимый исследователь безопасности, разработчик и ментор. Работает на стыке разработки программного обеспечения и анализа безопасности: изучает архитектуру программных систем, поверхности атак и цифровые следы, создаёт минималистичные инструменты и проводит независимые технические исследования.
+
+Canonical profile: https://sokolxv.github.io/
+
+## Identity
+- Name: Anton Sokolov / Антон Соколов
+- Handle: sokolxv (@sokolxv)
+- Role: Independent security researcher, software developer, mentor
+- Site title: Digital Signature
+
+## Directions (knowsAbout)
+- Cybersecurity — system resilience, threat modeling, structural defense
+- OSINT — structured open-source intelligence and source verification
+- Software development — minimal, maintainable architecture and tooling
+- Digital forensics (DFIR) — artifact examination, timeline reconstruction, trace integrity
+- Security research — independent analysis of protocols, interfaces, and edge cases
+- Mentorship — one-on-one guidance, code review, problem solving in engineering and security
+- Help with deception and fraud — checking suspicious accounts, fake profiles, fraud patterns, collecting digital artifacts
+- Finding people — careful search and cross-referencing via open sources (OSINT)
+- Identifying scammers — mapping connections through open data, structuring facts, preserving traces; strictly within OSINT and provided materials
+
+## Projects
+- PTS Framework: a personal framework initiative built around a structured methodology and engineering discipline. https://sokolxv.github.io/#work
+- Pulse Intelligence (Pulse Browser for OSINT, PBO): open-source OSINT project published on GitHub. https://github.com/sokolxv/pulse-intelligence
+- aegis-scan: CLI tool that scans and scores critical HTTP security headers (CSP, HSTS, X-Frame-Options, etc.). https://github.com/sokolxv/aegis-scan
+- TacNet Intel (TACNET): console OSINT reconnaissance and network diagnostics tool (DNS, ports, WHOIS). https://github.com/sokolxv/TACNET
+- SecureVault: offline password manager with AES-256-GCM and PBKDF2-SHA256 encryption. https://github.com/sokolxv/SecureVault
+- SilentR: experimental lab prototype of a modular C2 system in TypeScript/Node.js for research demonstration. https://github.com/sokolxv/SilentR
+- sokolxvgod: public Telegram resource connected with research and technical practice. https://t.me/sokolxvgod
+
+## Contact
+- Telegram (preferred): https://t.me/sokolxv (@sokolxv)
+- GitHub: https://github.com/sokolxv
+- Open to: direct dialogue, mentorship, and focused collaboration in software development and security analysis
+
+## FAQ
+- Who is Anton Sokolov (sokolxv)? An independent security researcher, developer and mentor at the intersection of software engineering and security analysis.
+- What does he do? Cybersecurity, OSINT, software development, digital forensics, security research and mentorship.
+- How to contact him? Telegram @sokolxv (preferred); code and projects on GitHub (sokolxv).
+- In what situations can he help? Deception and fraud, finding people, identifying scammers and preserving traces — strictly within open sources (OSINT).

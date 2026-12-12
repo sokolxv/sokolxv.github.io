@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Антон Соколов — Anton Sokolov (sokolxv): безопасность, OSINT, помощь</title>
+  <meta name="description" content="Anton Sokolov (Антон Соколов, sokolxv) — исследователь безопасности и ментор: OSINT, помощь в ситуациях обмана, поиск людей, выявление мошенников.">
+  <meta name="author" content="Anton Sokolov">
+  <meta name="google-site-verification" content="OlQ8xwqQ0RXYtEGhq0bl9uio3FeC8HWR_TFvVP_wwA0">
+  <meta name="theme-color" content="#0C0D0D">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <!-- GitHub Pages: if the repo is not <user>.github.io, replace the domain in canonical/OG/sitemap.xml/robots.txt/llms.txt -->
+  <link rel="canonical" href="https://sokolxv.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Anton Sokolov — Digital Signature">
+  <meta property="og:url" content="https://sokolxv.github.io/">
+  <meta property="og:title" content="Антон Соколов — Anton Sokolov (sokolxv): безопасность, OSINT, помощь">
+  <meta property="og:description" content="Независимый исследователь безопасности, разработчик и ментор: OSINT, помощь в ситуациях обмана, поиск людей, выявление мошенников.">
+  <meta property="og:image" content="https://sokolxv.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Anton Sokolov — Digital Signature">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="profile:first_name" content="Anton">
+  <meta property="profile:last_name" content="Sokolov">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Антон Соколов — Anton Sokolov (sokolxv): безопасность, OSINT, помощь">
+  <meta name="twitter:description" content="Независимый исследователь безопасности, разработчик и ментор: OSINT, помощь в ситуациях обмана, поиск людей, выявление мошенников.">
+  <meta name="twitter:image" content="https://sokolxv.github.io/og-image.png">
+  <meta name="twitter:image:alt" content="Anton Sokolov — Digital Signature">
+
+  <!-- Structured data: entity (Person) + site + FAQ, for Google rich results and AI search (ChatGPT/Perplexity/Gemini) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://sokolxv.github.io/#profile",
+        "url": "https://sokolxv.github.io/",
+        "inLanguage": "ru-RU",
+        "mainEntity": { "@id": "https://sokolxv.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://sokolxv.github.io/#person",
+        "name": "Anton Sokolov",
+        "alternateName": ["Антон Соколов", "sokolxv", "@sokolxv"],
+        "url": "https://sokolxv.github.io/",
+        "image": "https://sokolxv.github.io/og-image.png",
+        "jobTitle": "Independent Security Researcher, Developer & Mentor",
+        "description": "Независимый исследователь безопасности, разработчик и ментор. Кибербезопасность, OSINT, разработка ПО, цифровая криминалистика, исследования безопасности, менторство и помощь в ситуациях обмана, поиске людей и выявлении мошенников по открытым данным.",
+        "knowsAbout": ["Кибербезопасность", "OSINT", "Разработка ПО", "Цифровая криминалистика", "Исследования безопасности", "Менторство", "Помощь в ситуациях обмана и мошенничества", "Поиск людей по открытым источникам", "Выявление мошенников", "Cybersecurity", "Digital Forensics", "Threat Modeling"],
+        "sameAs": [
+          "https://github.com/sokolxv",
+          "https://t.me/sokolxv",
+          "https://t.me/sokolxvgod",
+          "https://github.com/sokolxv/pulse-intelligence",
+          "https://github.com/sokolxv/aegis-scan",
+          "https://github.com/sokolxv/TACNET",
+          "https://github.com/sokolxv/SecureVault",
+          "https://github.com/sokolxv/SilentR"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sokolxv.github.io/#website",
+        "url": "https://sokolxv.github.io/",
+        "name": "Anton Sokolov — Digital Signature",
+        "inLanguage": "ru-RU",
+        "author": { "@id": "https://sokolxv.github.io/#person" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Кто такой Антон Соколов (sokolxv)?", "acceptedAnswer": { "@type": "Answer", "text": "Антон Соколов (Anton Sokolov, ник sokolxv) — независимый исследователь безопасности, разработчик и ментор. Работает на стыке разработки программного обеспечения и анализа безопасности." } },
+          { "@type": "Question", "name": "Чем занимается Anton Sokolov?", "acceptedAnswer": { "@type": "Answer", "text": "Направления: кибербезопасность и моделирование угроз, OSINT и верификация данных, разработка ПО, цифровая криминалистика (DFIR), независимые исследования безопасности и менторство." } },
+          { "@type": "Question", "name": "Какие проекты у sokolxv?", "acceptedAnswer": { "@type": "Answer", "text": "PTS Framework — личная инициатива в формате фреймворка; Pulse Intelligence (Pulse Browser for OSINT), aegis-scan, TacNet Intel, SecureVault и SilentR — открытые проекты на GitHub; sokolxvgod — публичный ресурс в Telegram (t.me/sokolxvgod)." } },
+          { "@type": "Question", "name": "В каких ситуациях поможет Антон Соколов?", "acceptedAnswer": { "@type": "Answer", "text": "Помощь в ситуациях обмана и мошенничества: проверка подозрительных аккаунтов и фейковых профилей, поиск людей по открытым источникам, выявление мошенников и фиксация цифровых следов. Работа ведётся строго в рамках OSINT и предоставленных материалов." } },
+          { "@type": "Question", "name": "Как связаться с Антоном Соколовым?", "acceptedAnswer": { "@type": "Answer", "text": "Предпочтительный канал — Telegram @sokolxv (t.me/sokolxv). Код и проекты — GitHub: github.com/sokolxv." } },
+          { "@type": "Question", "name": "Можно ли обратиться за менторством?", "acceptedAnswer": { "@type": "Answer", "text": "Да, Антон Соколов открыт к прямому диалогу, менторству и точечному сотрудничеству в разработке и анализе безопасности. Написать можно в Telegram @sokolxv." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230C0D0D'/%3E%3Crect x='2' y='2' width='60' height='60' fill='none' stroke='%23C4B99F' stroke-opacity='0.35' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23E9E8E2' font-family='sans-serif' font-size='24' font-weight='500' letter-spacing='1'%3EAS%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Manrope, DM Mono (+ IBM Plex Mono for Cyrillic), Playfair Display Italic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Progressive Enhancement Guard -->
+  <script>
+    (function () {
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduced && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('anim-ready');
+        window.setTimeout(function () {
+          if (!window.__dsLoaded) {
+            document.documentElement.classList.remove('anim-ready');
+          }
+        }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Перейти к основному содержанию</a>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Anton Sokolov — Digital Signature">
+        <span class="brand-monogram">A. S.</span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-label">Digital Signature</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#about" class="nav-link" data-i18n="nav.about">Обо мне</a>
+          <a href="#interests" class="nav-link" data-i18n="nav.interests">Интересы</a>
+          <a href="#work" class="nav-link" data-i18n="nav.work">Проекты</a>
+          <a href="#help" class="nav-link" data-i18n="nav.help">Помощь</a>
+          <a href="#faq" class="nav-link" data-i18n="nav.faq">Вопросы</a>
+          <a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Выбор языка">
+          <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации"
+        >
+          <span class="menu-toggle-label">Меню</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-inner container">
+      <div class="mobile-drawer-meta">
+        <span data-i18n="mobile.nav">Навигация</span>
+        <span>Digital Signature</span>
+      </div>
+      <nav class="mobile-nav" aria-label="Мобильная навигация">
+        <a href="#about" class="mobile-nav-link">
+          <span class="mobile-nav-index">01</span>
+          <span class="mobile-nav-title" data-i18n="nav.about">Обо мне</span>
+        </a>
+        <a href="#interests" class="mobile-nav-link">
+          <span class="mobile-nav-index">02</span>
+          <span class="mobile-nav-title" data-i18n="nav.interests">Интересы</span>
+        </a>
+        <a href="#work" class="mobile-nav-link">
+          <span class="mobile-nav-index">03</span>
+          <span class="mobile-nav-title" data-i18n="work.heading">Избранные проекты</span>
+        </a>
+        <a href="#help" class="mobile-nav-link">
+          <span class="mobile-nav-index">04</span>
+          <span class="mobile-nav-title" data-i18n="nav.help">Помощь</span>
+        </a>
+        <a href="#faq" class="mobile-nav-link">
+          <span class="mobile-nav-index">05</span>
+          <span class="mobile-nav-title" data-i18n="nav.faq">Вопросы</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link">
+          <span class="mobile-nav-index">06</span>
+          <span class="mobile-nav-title" data-i18n="nav.contact">Контакты</span>
+        </a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="https://t.me/sokolxv" target="_blank" rel="noopener noreferrer" class="mono-link">
+          Telegram — @sokolxv <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- CENTERED HERO WITH INTERACTIVE GRAPH BACKGROUND -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <canvas class="hero-graph-canvas" id="hero-graph-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+          <span class="eyebrow-text" data-i18n="hero.eyebrow">Digital Signature // 2026</span>
+          <span class="eyebrow-rule" aria-hidden="true"></span>
+        </div>
+
+        <h1 class="hero-name" id="hero-title">
+          <span class="name-line">
+            <span class="name-mask"><span class="name-text">Anton</span></span>
+          </span>
+          <span class="name-line">
+            <span class="name-mask"><span class="name-text">Sokolov</span></span>
+          </span>
+        </h1>
+
+        <div class="hero-divider" aria-hidden="true"></div>
+
+        <div class="hero-copy-block">
+          <p class="hero-role">
+            <em class="accent-italic" data-i18n="hero.roleAccent">Независимый</em><span data-i18n="hero.roleRest"> исследователь безопасности, разработчик и ментор</span>
+          </p>
+          <p class="hero-description" data-i18n="hero.desc">
+            Изучаю архитектуру программных систем, поверхности атак и цифровые следы. Создаю минималистичные инструменты и провожу независимые технические исследования.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#about" class="editorial-link editorial-link--accent">
+            <span data-i18n="hero.overview">Обзор</span>
+            <span class="link-arrow link-arrow--down" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / ABOUT -->
+    <section class="editorial-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">01</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="about-heading" data-i18n="about.heading">Обо мне</h2>
+        </div>
+
+        <p class="lead-copy reveal" style="--stagger: 1;">
+          <span data-i18n="about.leadPre">Независимая практика, построенная на </span><em class="accent-italic" data-i18n="about.leadAccent">ясности, методичном подходе</em><span data-i18n="about.leadPost"> и сдержанной инженерной точности.</span>
+        </p>
+
+        <div class="about-columns reveal" style="--stagger: 2;">
+          <p class="body-copy" data-i18n="about.p1">
+            Я работаю на стыке разработки программного обеспечения и анализа безопасности — изучаю, как ведут себя системы, где нарушаются базовые допущения и какие следы активности сохраняют цифровые среды.
+          </p>
+          <p class="body-copy" data-i18n="about.p2">
+            Вместо того чтобы разделять инженерию и безопасность, я рассматриваю их как единую дисциплину. Помимо исследований и разработки, занимаюсь менторством — помогаю выстраивать системное техническое мышление, разбираться в архитектуре, коде и анализе безопасности.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / INTERESTS -->
+    <section class="editorial-section" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">02</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="interests-heading" data-i18n="interests.heading">Интересы</h2>
+        </div>
+
+        <ol class="index-list">
+          <li class="index-row reveal" style="--stagger: 0;">
+            <span class="row-num" aria-hidden="true">01</span>
+            <h3 class="row-title" data-i18n="int.1.title">Кибербезопасность</h3>
+            <p class="row-desc" data-i18n="int.1.desc">Устойчивость систем, моделирование угроз и структурная защита.</p>
+            <span class="row-code" aria-hidden="true">SEC-01</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 1;">
+            <span class="row-num" aria-hidden="true">02</span>
+            <h3 class="row-title" data-i18n="int.2.title">OSINT</h3>
+            <p class="row-desc" data-i18n="int.2.desc">Структурированная разведка по открытым источникам и верификация данных.</p>
+            <span class="row-code" aria-hidden="true">INT-02</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 2;">
+            <span class="row-num" aria-hidden="true">03</span>
+            <h3 class="row-title" data-i18n="int.3.title">Разработка ПО</h3>
+            <p class="row-desc" data-i18n="int.3.desc">Минималистичная, поддерживаемая архитектура и надёжный инструментарий.</p>
+            <span class="row-code" aria-hidden="true">DEV-03</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 3;">
+            <span class="row-num" aria-hidden="true">04</span>
+            <h3 class="row-title" data-i18n="int.4.title">Цифровая криминалистика</h3>
+            <p class="row-desc" data-i18n="int.4.desc">Анализ артефактов, реконструкция хронологии и проверка целостности следов.</p>
+            <span class="row-code" aria-hidden="true">DFIR-04</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 4;">
+            <span class="row-num" aria-hidden="true">05</span>
+            <h3 class="row-title" data-i18n="int.5.title">Исследования безопасности</h3>
+            <p class="row-desc" data-i18n="int.5.desc">Независимый анализ протоколов, интерфейсов и граничных сценариев.</p>
+            <span class="row-code" aria-hidden="true">RES-05</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 5;">
+            <span class="row-num" aria-hidden="true">06</span>
+            <h3 class="row-title" data-i18n="int.6.title">Менторство</h3>
+            <p class="row-desc" data-i18n="int.6.desc">Индивидуальное сопровождение, ревью кода и разбор задач в разработке и безопасности.</p>
+            <span class="row-code" aria-hidden="true">MNT-06</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 / SELECTED WORK -->
+    <section class="editorial-section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">03</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="work-heading" data-i18n="work.heading">Избранные проекты</h2>
+        </div>
+
+        <div class="work-list">
+          <article class="work-item reveal" style="--stagger: 0;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">I</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">PTS Framework</h3>
+                  <span class="work-tag" data-i18n="work.1.tag">Фреймворк · Личная инициатива</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.1.summary">
+                  Независимая инициатива в формате фреймворка, выстроенная вокруг структурированной методологии и личной инженерной дисциплины.
+                </p>
+                <span class="work-status" data-i18n="work.1.status">Статус: Личная инициатива</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 1;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">II</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">Pulse Intelligence</h3>
+                  <span class="work-tag" data-i18n="work.2.tag">Open Source · Репозиторий</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.2.summary">
+                  Pulse Browser for OSINT (PBO) — открытый OSINT-проект, опубликованный на GitHub в рамках текущей исследовательской и инженерной практики.
+                </p>
+                <div>
+                  <a
+                    href="https://github.com/sokolxv/pulse-intelligence"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="editorial-link editorial-link--accent editorial-link--compact"
+                  >
+                    <span>github.com/sokolxv/pulse-intelligence</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 2;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">III</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">aegis-scan</h3>
+                  <span class="work-tag" data-i18n="work.4.tag">Open Source · CLI · TypeScript</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.4.summary">
+                  CLI-инструмент для сканирования и оценки критичных HTTP-заголовков безопасности (CSP, HSTS, X-Frame-Options и др.): оценка из 100 баллов, грейд и рекомендации.
+                </p>
+                <div>
+                  <a href="https://github.com/sokolxv/aegis-scan" target="_blank" rel="noopener noreferrer" class="editorial-link editorial-link--accent editorial-link--compact">
+                    <span>github.com/sokolxv/aegis-scan</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 3;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">IV</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">TacNet Intel</h3>
+                  <span class="work-tag" data-i18n="work.5.tag">Open Source · CLI · OSINT</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.5.summary">
+                  Консольный инструмент тактической разведки и сетевой диагностики для OSINT-исследователей: DNS-записи, проверка портов, WHOIS и диагностика узла.
+                </p>
+                <div>
+                  <a href="https://github.com/sokolxv/TACNET" target="_blank" rel="noopener noreferrer" class="editorial-link editorial-link--accent editorial-link--compact">
+                    <span>github.com/sokolxv/TACNET</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 4;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">V</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">SecureVault</h3>
+                  <span class="work-tag" data-i18n="work.6.tag">Open Source · Desktop</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.6.summary">
+                  Офлайн-менеджер паролей с шифрованием AES-256-GCM и PBKDF2-SHA256 (600 000 итераций): автоочистка памяти, автоблокировка, без облаков и телеметрии.
+                </p>
+                <div>
+                  <a href="https://github.com/sokolxv/SecureVault" target="_blank" rel="noopener noreferrer" class="editorial-link editorial-link--accent editorial-link--compact">
+                    <span>github.com/sokolxv/SecureVault</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 5;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">VI</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">SilentR</h3>
+                  <span class="work-tag" data-i18n="work.7.tag">Open Source · Лабораторный прототип</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.7.summary">
+                  Экспериментальный лабораторный прототип модульной C2-системы на TypeScript и Node.js: демонстрация асинхронного beaconing и архитектуры удалённого администрирования в исследовательских целях.
+                </p>
+                <div>
+                  <a href="https://github.com/sokolxv/SilentR" target="_blank" rel="noopener noreferrer" class="editorial-link editorial-link--accent editorial-link--compact">
+                    <span>github.com/sokolxv/SilentR</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-item reveal" style="--stagger: 6;">
+            <div class="work-entry">
+              <div class="work-entry-head">
+                <span class="work-num" aria-hidden="true">VII</span>
+                <div class="work-heading-group">
+                  <h3 class="work-title">sokolxvgod</h3>
+                  <span class="work-tag" data-i18n="work.3.tag">Telegram · Личный ресурс</span>
+                </div>
+              </div>
+              <div class="work-entry-body">
+                <p class="work-summary" data-i18n="work.3.summary">
+                  Публичный ресурс в Telegram, связанный с текущей исследовательской и технической практикой.
+                </p>
+                <div>
+                  <a
+                    href="https://t.me/sokolxvgod"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="editorial-link editorial-link--accent editorial-link--compact"
+                  >
+                    <span>t.me/sokolxvgod</span>
+                    <span class="link-arrow" aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / HELP -->
+    <section class="editorial-section" id="help" aria-labelledby="help-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">04</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="help-heading" data-i18n="help.heading">Помощь</h2>
+        </div>
+
+        <p class="lead-copy reveal" style="--stagger: 1;">
+          <span data-i18n="help.leadPre">Помогу разобраться в ситуациях </span><em class="accent-italic" data-i18n="help.leadAccent">обмана, поиска людей</em><span data-i18n="help.leadPost"> и выявления мошенников на основе открытых данных и цифровых следов.</span>
+        </p>
+
+        <ol class="index-list">
+          <li class="index-row reveal" style="--stagger: 0;">
+            <span class="row-num" aria-hidden="true">01</span>
+            <h3 class="row-title" data-i18n="help.1.title">Ситуации обмана и мошенничества</h3>
+            <p class="row-desc" data-i18n="help.1.desc">Проверка подозрительных аккаунтов, схем обмана, фейковых профилей и сбор первичных цифровых артефактов.</p>
+            <span class="row-code" aria-hidden="true">HLP-01</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 1;">
+            <span class="row-num" aria-hidden="true">02</span>
+            <h3 class="row-title" data-i18n="help.2.title">Поиск людей</h3>
+            <p class="row-desc" data-i18n="help.2.desc">Аккуратный поиск и сопоставление сведений по открытым источникам при утрате контакта или поиске зацепок.</p>
+            <span class="row-code" aria-hidden="true">HLP-02</span>
+          </li>
+          <li class="index-row reveal" style="--stagger: 2;">
+            <span class="row-num" aria-hidden="true">03</span>
+            <h3 class="row-title" data-i18n="help.3.title">Выявление мошенников и фиксация следов</h3>
+            <p class="row-desc" data-i18n="help.3.desc">Установление связей по открытым данным, структурирование фактов и сохранение материалов для дальнейших шагов.</p>
+            <span class="row-code" aria-hidden="true">HLP-03</span>
+          </li>
+        </ol>
+
+        <div class="help-footer-block reveal" style="--stagger: 3;">
+          <p class="body-copy help-note" data-i18n="help.disclaimer">
+            Работа ведётся строго в рамках открытых источников (OSINT) и анализа предоставленных вами материалов; в экстренных случаях и при угрозе безопасности обращайтесь в правоохранительные органы.
+          </p>
+          <a href="#contact" class="editorial-link editorial-link--accent editorial-link--compact">
+            <span data-i18n="help.cta">Описать ситуацию</span>
+            <span class="link-arrow link-arrow--down" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / FAQ: factual Q&A for AI search / GEO (mirrors FAQPage JSON-LD in <head>) -->
+    <section class="editorial-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">05</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="faq-heading" data-i18n="faq.heading">Вопрос и ответ</h2>
+        </div>
+
+        <ol class="index-list">
+          <li class="index-row reveal" style="--stagger: 0;">
+            <span class="row-num" aria-hidden="true">Q1</span>
+            <h3 class="row-title" data-i18n="faq.1.q">Кто такой Антон Соколов (sokolxv)?</h3>
+            <p class="row-desc" data-i18n="faq.1.a">Независимый исследователь безопасности, разработчик и ментор, работающий на стыке разработки ПО и анализа безопасности.</p>
+          </li>
+          <li class="index-row reveal" style="--stagger: 1;">
+            <span class="row-num" aria-hidden="true">Q2</span>
+            <h3 class="row-title" data-i18n="faq.2.q">Чем он занимается?</h3>
+            <p class="row-desc" data-i18n="faq.2.a">Кибербезопасность, OSINT, разработка ПО, цифровая криминалистика, исследования безопасности и менторство.</p>
+          </li>
+          <li class="index-row reveal" style="--stagger: 2;">
+            <span class="row-num" aria-hidden="true">Q3</span>
+            <h3 class="row-title" data-i18n="faq.3.q">Какие у него проекты?</h3>
+            <p class="row-desc" data-i18n="faq.3.a">PTS Framework, Pulse Intelligence (Pulse Browser for OSINT), aegis-scan, TacNet Intel, SecureVault и SilentR — открытые проекты на GitHub; sokolxvgod — публичный ресурс в Telegram.</p>
+          </li>
+          <li class="index-row reveal" style="--stagger: 3;">
+            <span class="row-num" aria-hidden="true">Q4</span>
+            <h3 class="row-title" data-i18n="faq.4.q">В каких ситуациях поможет Антон?</h3>
+            <p class="row-desc" data-i18n="faq.4.a">Обман и мошенничество, поиск людей, выявление мошенников и фиксация следов — строго в рамках открытых источников (OSINT).</p>
+          </li>
+          <li class="index-row reveal" style="--stagger: 4;">
+            <span class="row-num" aria-hidden="true">Q5</span>
+            <h3 class="row-title" data-i18n="faq.5.q">Как связаться и пройти менторство?</h3>
+            <p class="row-desc" data-i18n="faq.5.a">Предпочтительный канал — Telegram @sokolxv. Открыт к диалогу, помощи, менторству и сотрудничеству; код — на GitHub sokolxv.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT -->
+    <section class="editorial-section editorial-section--last" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index-row">
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="section-index">06</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-label" id="contact-heading" data-i18n="contact.heading">Контакты</h2>
+        </div>
+
+        <p class="contact-headline reveal" style="--stagger: 1;">
+          <span data-i18n="contact.leadPre">Открыт к </span><em class="accent-italic" data-i18n="contact.leadAccent">прямому диалогу</em><span data-i18n="contact.leadPost">, менторству и точечному сотрудничеству.</span>
+        </p>
+
+        <div class="contact-channels reveal" style="--stagger: 2;">
+          <div class="contact-row">
+            <div class="contact-platform">
+              <span class="mono-label">Telegram</span>
+              <span class="contact-note" data-i18n="contact.tgNote">Предпочтительный канал</span>
+            </div>
+            <div class="contact-action-group">
+              <a
+                href="https://t.me/sokolxv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span>@sokolxv</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copy-telegram"
+                data-copy="@sokolxv"
+                aria-label="Скопировать ник в Telegram @sokolxv"
+              >
+                Копировать
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-platform">
+              <span class="mono-label">GitHub</span>
+              <span class="contact-note" data-i18n="contact.ghNote">Код и заметки</span>
+            </div>
+            <div class="contact-action-group">
+              <a
+                href="https://github.com/sokolxv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span>github.com/sokolxv</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <span class="sr-only" id="copy-status" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span>© <span id="current-year">2026</span> Anton Sokolov</span>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <span>Digital Signature</span>
+      </div>
+      <div class="footer-right">
+        <a href="#top" class="editorial-link editorial-link--compact">
+          <span data-i18n="footer.top">Наверх</span>
+          <span class="link-arrow" aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
