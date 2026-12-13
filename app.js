@@ -76,6 +76,8 @@
       'work.7.tag': 'Open Source · Лабораторный прототип',
       'work.7.summary':
         'Экспериментальный лабораторный прототип модульной C2-системы на TypeScript и Node.js: демонстрация асинхронного beaconing и архитектуры удалённого администрирования в исследовательских целях.',
+      'academy.heading': 'Академия',
+      'academy.mini.desc': 'OSINT — 1 месяц · CYBERSEC — 6 месяцев · RED TEAMING — 2 месяца. Архив 127+ материалов сразу после оплаты, обучение с личным сопровождением основателя.',
       'help.heading': 'Помощь',
       'help.leadPre': 'Помогу разобраться в ситуациях ',
       'help.leadAccent': 'обмана, поиска людей',
@@ -184,6 +186,8 @@
       'work.7.tag': 'Open Source · Research Prototype',
       'work.7.summary':
         'An experimental lab prototype of a modular C2 system in TypeScript and Node.js, demonstrating asynchronous beaconing and lightweight remote-administration architecture for research purposes.',
+      'academy.heading': 'Academy',
+      'academy.mini.desc': "OSINT — 1 month · CYBERSEC — 6 months · RED TEAMING — 2 months. 127+ archive materials with instant access after payment, training with the founder's personal guidance.",
       'help.heading': 'Help',
       'help.leadPre': 'I can help in cases of ',
       'help.leadAccent': 'deception, finding people',
